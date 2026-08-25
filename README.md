@@ -1,3 +1,5 @@
+
+
 # WiFi_device_fingerprint
 **Datasets and codes for extracting nonlinear phase errors as WiFi devices fingerprints based on CSIs (Channel State Information). All data is collected at 2.4GHz OFDM wireless signal.**
 
@@ -60,7 +62,7 @@ Dataset II contains three folders. The contents are similar to Dataset I.
 
 Codes:
 ---
-Use ``dataset2_preprocessing.m`` for data analysis and phase extraction.
+Use ``dataset2_preprocessing.m`` for data analysis and phase extraction. The MEX source ``unpack_float.c`` unpacks Nexmon CSI data.
 
 Device_type_traffic
 ===
@@ -78,4 +80,3 @@ Device_type_traffic contains network traffic packets of 19 devices in the proces
 Codes
 ---
 Use ``device_type.m`` for data analysis and traffic features extraction.
-
